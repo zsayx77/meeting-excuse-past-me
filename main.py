@@ -1,6 +1,6 @@
 import os
 
-LINE = "Sorry, I trusted past me to remind me, and past me has let us both down before."
+LINE = "Sorry, boss — I trusted past me to remind me, and past me has let us both down before."
 
 def main():
     out_dir = "/output"
